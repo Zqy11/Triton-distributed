@@ -1,0 +1,36 @@
+python/mega_kernel/core/__init__.py
+  s_dc71d93b72c50a::t_0a04f420535b6d 1-24
+python/mega_kernel/core/scheduler.py
+  s_dc71d93b72c50a::t_0a04f420535b6d 1-123
+python/mega_kernel/core/task_base.py
+  s_dc71d93b72c50a::t_0a04f420535b6d 1-182
+python/mega_kernel/builder.py
+  s_dc71d93b72c50a::t_0a04f420535b6d 1-95,98-167,176,178-267,269-315,317-350
+  s_dc71d93b72c50a::t_d32f09c53bf925 316
+  s_dc71d93b72c50a::t_c75a70f031b3ec 96-97
+  s_dc71d93b72c50a::t_e615563c0249dd 168-170,173-175
+  s_dc71d93b72c50a::t_3922d9d1aa9146 177
+  s_dc71d93b72c50a::t_a7c97c6af9e1e2 268
+python/mega_kernel/core/task_context.py
+  s_dc71d93b72c50a::t_0a04f420535b6d 1-235
+python/mega_kernel/core/code_generator.py
+  s_dc71d93b72c50a::t_0a04f420535b6d 1-160
+python/mega_kernel/__init__.py
+  s_dc71d93b72c50a::t_0a04f420535b6d 1-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9e7fc6594aabf5ae7a920ad8b3953b87a6f7dd73",
+  "prompts": {},
+  "sessions": {
+    "s_dc71d93b72c50a": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "session-f8a6c21a-6d48-4553-a9f9-52bc5a05eb11",
+        "model": "codefuse_official_channel/GLM-5.3:glink_domestic"
+      },
+      "human_author": "Zqy11 <841971412@qq.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+python/mega_kernel/tasks/__init__.py
+  s_dc71d93b72c50a::t_61a8f6ab4dd532 1-33
+python/mega_kernel/kernels/__init__.py
+  s_dc71d93b72c50a::t_61a8f6ab4dd532 1-41
+python/mega_kernel/kernels/fp8_gemm.py
+  s_dc71d93b72c50a::t_61a8f6ab4dd532 1-339
+python/mega_kernel/tasks/fp8_gemm.py
+  s_dc71d93b72c50a::t_61a8f6ab4dd532 1-148
+python/mega_kernel/test/test_fp8_gemm.py
+  s_dc71d93b72c50a::t_61a8f6ab4dd532 1-495
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c19f0c225132d5eb477857aeb72845090bfce371",
+  "prompts": {},
+  "sessions": {
+    "s_dc71d93b72c50a": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "session-f8a6c21a-6d48-4553-a9f9-52bc5a05eb11",
+        "model": "codefuse_official_channel/GLM-5.3:glink_domestic"
+      },
+      "human_author": "Zqy11 <841971412@qq.com>"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+python/triton_dist/kernels/nvidia/mega_moe_gluon.py
+  s_a8bebbf421d756::t_7a47ee0b3cd17a 1-6949
+python/triton_dist/test/nvidia/test_mega_moe_gluon.py
+  s_a8bebbf421d756::t_7a47ee0b3cd17a 1-27,29-37,39,41-42,44,46-47,49-99,101-1210
+  s_a8bebbf421d756::t_f45b8eda8b42ac 28
+  s_a8bebbf421d756::t_bea9d90af9c98e 38
+  s_a8bebbf421d756::t_fbbd762df2bf7b 40
+  s_a8bebbf421d756::t_4d31a416ee227e 43
+  s_a8bebbf421d756::t_08ecee85ccba5a 45
+  s_a8bebbf421d756::t_081a6852a10af4 48
+  s_a8bebbf421d756::t_0010d5a63ffba3 100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "707e7e60c4efd318d117ce8dfa38ae970735e5ca",
+  "prompts": {},
+  "sessions": {
+    "s_a8bebbf421d756": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "session-1fa75fed-1e07-4bed-b302-46b41a1a84a7",
+        "model": "codefuse_official_channel/GLM-5.3"
+      },
+      "human_author": "Zqy11 <841971412@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7a47ee0b3cd17a": 3
+  }
+}
